@@ -235,7 +235,7 @@ No external database is required.
 
 ---
 
-# 📈 Project Highlights
+#  Project Highlights
 
 - ✔ Modular project structure
 - ✔ RESTful API design
