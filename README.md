@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Storage-JSON-orange?style=for-the-badge">
 </p>
 
-**Software Engineering Apprenticeship 2026 – Take Home Assignment**
+**Software Engineering Apprenticeship 2026 – Assignment**
 
 </div>
 
@@ -269,8 +269,6 @@ No external database is required.
 
 ## 🎉 Project Completed Successfully
 
-**Developed as part of the Software Engineering Apprenticeship 2026 Take-Home Assignment**
-
-⭐ Thank you for reviewing this project.
+ Thank you for reviewing this project.
 
 </div>
